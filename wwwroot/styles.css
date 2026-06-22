@@ -1,0 +1,46 @@
+body { font-family: Arial, sans-serif; padding: 16px; background: #ffffff; color: #111; }
+
+#controls { margin-bottom: 12px; }
+
+table { width: 100%; border-collapse: collapse; margin-bottom: 16px; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+
+.near-expiry { background: #ffcccc; }
+.low-stock { background: #fff4cc; }
+/* If both classes apply, near-expiry should take precedence */
+.near-expiry.low-stock { background: #ffb3b3; }
+
+form div { margin-bottom: 8px; }
+
+
+/* Inputs: consistent appearance and focus state */
+input[type="text"], input[type="number"], input[type="date"], input[type="search"], textarea {
+  padding: 8px 10px;
+  border: 1px solid #cfcfcf;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Make form inputs full-width but keep search control flexible */
+form input, form textarea { max-width: 100%; }
+#controls input { width: 100%; max-width: 420px; padding:8px 10px; }
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37,99,235,0.08);
+}
+
+@media (max-width:640px) {
+  body { padding: 12px }
+}
+
+/* Form rows: label above input for clarity */
+.form { max-width: 720px; }
+.form-row { display:flex; flex-direction:column; margin-bottom:10px }
+.form-row label { font-weight:600; margin-bottom:6px; color:#222 }
+.form-row input, .form-row textarea { width:100%; padding:10px 12px; border:1px solid #d0d0d0; border-radius:6px }
+.form-row textarea { min-height:90px }
+.form-row button { width:120px; padding:10px; }
