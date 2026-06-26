@@ -11,11 +11,13 @@ namespace PharmacyApi.Services
     public class JsonMedicineRepository
     {
         private readonly string _filePath;
+        private readonly string _seedFilePath;
         private readonly object _lock = new object();
 
         public JsonMedicineRepository()
         {
             _filePath = Path.Combine(AppContext.BaseDirectory, "medicines.json");
+            _seedFilePath = Path.Combine(AppContext.BaseDirectory, "medicines.seed.json");
             EnsureFileExists();
         }
 
@@ -27,7 +29,14 @@ namespace PharmacyApi.Services
                 {
                     if (!File.Exists(_filePath))
                     {
-                        File.WriteAllText(_filePath, "[]");
+                        if (File.Exists(_seedFilePath))
+                        {
+                            File.Copy(_seedFilePath, _filePath, overwrite: true);
+                        }
+                        else
+                        {
+                            File.WriteAllText(_filePath, "[]");
+                        }
                     }
                 }
             }

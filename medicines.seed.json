@@ -1,0 +1,101 @@
+[
+  {
+    "Id": "11111111-1111-1111-1111-111111111111",
+    "FullName": "Paracetamol 500mg Tablets",
+    "Notes": "Used for pain relief and fever.",
+    "ExpiryDate": "2027-12-31T00:00:00",
+    "Quantity": 100,
+    "Price": 12.50,
+    "Brand": "MediCare"
+  },
+  {
+    "Id": "22222222-2222-2222-2222-222222222222",
+    "FullName": "Amoxicillin 250mg Capsules",
+    "Notes": "Antibiotic prescribed by a doctor.",
+    "ExpiryDate": "2027-08-31T00:00:00",
+    "Quantity": 60,
+    "Price": 24.99,
+    "Brand": "HealthPlus"
+  },
+  {
+    "Id": "33333333-3333-3333-3333-333333333333",
+    "FullName": "Cetirizine 10mg Tablets",
+    "Notes": "For allergy relief.",
+    "ExpiryDate": "2028-03-31T00:00:00",
+    "Quantity": 85,
+    "Price": 15.75,
+    "Brand": "AllerFree"
+  },
+  {
+    "Id": "44444444-4444-4444-4444-444444444444",
+    "FullName": "Ibuprofen 400mg Tablets",
+    "Notes": "Anti-inflammatory pain reliever.",
+    "ExpiryDate": "2027-11-30T00:00:00",
+    "Quantity": 120,
+    "Price": 18.40,
+    "Brand": "PainOff"
+  },
+  {
+    "Id": "55555555-5555-5555-5555-555555555555",
+    "FullName": "Omeprazole 20mg Capsules",
+    "Notes": "For acidity and reflux.",
+    "ExpiryDate": "2028-06-30T00:00:00",
+    "Quantity": 70,
+    "Price": 34.20,
+    "Brand": "GastroCare"
+  },
+  {
+    "Id": "66666666-6666-6666-6666-666666666666",
+    "FullName": "Azithromycin 500mg Tablets",
+    "Notes": "Use only under prescription.",
+    "ExpiryDate": "2027-10-15T00:00:00",
+    "Quantity": 45,
+    "Price": 52.00,
+    "Brand": "BioCure"
+  },
+  {
+    "Id": "77777777-7777-7777-7777-777777777777",
+    "FullName": "Metformin 500mg Tablets",
+    "Notes": "Commonly used for type 2 diabetes.",
+    "ExpiryDate": "2028-01-31T00:00:00",
+    "Quantity": 150,
+    "Price": 22.10,
+    "Brand": "GlucoLife"
+  },
+  {
+    "Id": "88888888-8888-8888-8888-888888888888",
+    "FullName": "Amlodipine 5mg Tablets",
+    "Notes": "For blood pressure management.",
+    "ExpiryDate": "2028-05-31T00:00:00",
+    "Quantity": 90,
+    "Price": 19.95,
+    "Brand": "CardioWell"
+  },
+  {
+    "Id": "99999999-9999-9999-9999-999999999999",
+    "FullName": "Vitamin D3 60000 IU Softgels",
+    "Notes": "Weekly supplement as advised.",
+    "ExpiryDate": "2029-02-28T00:00:00",
+    "Quantity": 200,
+    "Price": 9.99,
+    "Brand": "NutraSun"
+  },
+  {
+    "Id": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+    "FullName": "ORS Sachets",
+    "Notes": "For dehydration support.",
+    "ExpiryDate": "2028-09-30T00:00:00",
+    "Quantity": 300,
+    "Price": 4.50,
+    "Brand": "HydraPlus"
+  },
+  {
+    "Id": "bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb",
+    "FullName": "Salbutamol Inhaler 100mcg",
+    "Notes": "For quick relief in asthma symptoms.",
+    "ExpiryDate": "2027-12-15T00:00:00",
+    "Quantity": 35,
+    "Price": 145.00,
+    "Brand": "AirEase"
+  }
+]
